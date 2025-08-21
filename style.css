@@ -1,0 +1,602 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.dropdown-toggle::after{
+    display: none;
+}
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+.dropdown-menu{
+    display: none;
+}
+.navbutton{
+    border-radius: 30px;
+    width:150px ;
+    height:58px ;
+    background-color:#0087DB;
+    border: none;
+    text-align: center;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-item{
+    margin-left: 7px;
+}
+.check{
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+.check li{
+    line-height: 1;
+    display: block;
+}
+.carousel1{
+    background-image:linear-gradient(rgba(0,0,0,0.5)),url(image/crop\ caro.jpg);
+    background-size: cover;
+    object-fit: cover;
+    position: relative;
+    margin-bottom: 25px;
+    height: 512.797px;
+}
+a{
+    text-decoration: none;
+    text-align: center;
+}
+#cartext1{
+    color: white;
+    display: block;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-61%, -20%);
+    width: 58%}
+.cartext1{
+    font-size: 40px;
+    font-weight: 600;
+    padding: 5px 10px;
+}
+.but1{
+    border-radius: 30px;
+    background-color:#0087DB ;
+    border: none;
+    margin: 5px 10px;
+    padding: 12px 25px;
+    height: 50px;
+    width: 147px;
+    color:white;
+
+}
+.carousel2{
+    background-image:linear-gradient(rgba(0,0,0,0.5)),url(image/crop\ caro2.jpg);
+    background-size: cover;
+    position: relative; 
+    height: 512px;
+    margin-bottom:25px;
+}
+#cartext2{
+    color: white;
+    display: block;
+    top: 44%;
+    left: 18%;
+    position: absolute;
+}
+.cartext2{
+    font-size: 40px;
+    font-weight: 600;
+    padding-bottom: 10px;
+
+}
+.but2{
+    border-radius: 30px;
+    background-color:#0087DB ;
+    border: none;
+    padding: 12px 25px;
+    height: 50px;
+    width: 197px;
+    color:white;
+    margin: 0px 10px;
+}
+.carousel3{
+    background-image:linear-gradient(rgba(0,0,0,0.5)),url(image/cro\ caro\ 3.jpg);
+    background-size: cover;
+    position: relative;
+    margin-bottom: 25px;
+    height: 512px;
+}
+#cartext3{
+    color: white;
+    display: block;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-60%, -36%);
+    width: 58%;
+}
+.cartext3{
+    font-size: 30px;
+    font-weight: 600px;
+    padding: 5px 10px;
+}
+.but3{
+    border-radius: 30px;
+    background-color:#0087DB;
+    border: none;
+    margin: 5px 10px;
+    padding: 12px 25px;
+    height: 50px;
+    width: 147px;
+    color:white;
+}
+.ptext{
+    margin: 0px 0px 40px;
+    padding: 5px 10px;
+    font-size:16px;
+}
+.views{
+    background-image:url(image/pattern-bg.jpg);
+    background-size: cover;
+    position: relative;
+    height: 468px;
+    padding: 42px 0px;
+}
+#viewsp{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    margin: 0px 95.5px;
+}
+.viewsc1{
+    width: 324px;
+    padding: 10px;
+    margin-right: 30px;
+}
+.viewsc1a{
+    margin: 0px 0px 50px;
+    font-size: 16px;
+    font-weight: 500;
+    width: 304px;
+}
+#pcheck{
+    padding: 10px;
+    width: 246px;
+    margin: 0px 5px;
+
+}
+.vbut{
+    padding: 12px 24px;
+    width: 225.59px;
+    height: 40px;
+    text-align: center;
+    border-radius: 30px;
+    background-color: white;
+}
+.numb{
+    font-size: 60px;
+    font-weight: 700;
+    width: 68.621px;
+    height: 60px;
+}
+.letter{
+    font-size: 60px;
+    font-weight: 700;
+    width: 71.51px;
+    height: 60px;
+}
+#Feat{
+    background:#F0F0F0;
+    margin-top: 50px;
+    padding: 10px;
+    opacity: 0.5;
+}
+.Featured{
+    text-align: center;
+    color:#0087DB;
+    padding: 10px;
+}
+#Featured{
+    display: flex;
+    justify-content: space-between;
+}
+#Featured img{
+    padding: 10px;
+    height: 60px;
+}
+#benefit{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 105.5px;
+    padding: 64px 0px 0px;
+}
+.butfeat{
+    border-radius: 20px;
+    background-color: #C0E7FF;
+    width:185px;
+    height:21px;
+    text-align: center;
+}
+.butfeat1{
+    border-radius: 30px;
+    background-color:#0087DB ;
+    border:2px solid #0087DB;
+    margin: 5px 10px;
+    padding: 12px 25px;
+    height: 50px;
+    width: 147px;
+    color:white;
+}
+.butfeat1:hover{
+    background-color:white ;
+    color: #0087DB;
+}
+.parentcard{
+    padding: 0px 0px 64px;
+    height: 246px;
+}
+#colp{
+    padding: 10px;
+}
+.card{
+    background-color:#0087DB;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    height: 180px;
+}
+#card1{
+    display: flex;
+    padding: 10px 0px;
+}
+.cardimg{
+    padding: 10px;
+}
+.card2{
+    border-radius: 20px;
+    padding: 10px;
+    background-color:#EEEEEE ;
+    padding: 0px 10px;
+    height: 180px;
+}
+.cardd{
+    padding: 10px;
+}
+.cardh2{
+    font-size:20px ;
+    font-weight: 700;
+}
+.pnews{
+    padding: 42px 0px;
+    height: 427.562px;
+    display: flex;
+}
+.none{
+    padding: 10px;
+    width: 93.781px;
+}
+.none1{
+    padding: 10px;
+    width: 49.046px;
+}
+.slanews{
+    padding: 10px;
+    height: 343px;
+    width: 521px;
+}
+.newsh2{
+    font-size:44px ;
+    font-weight: 700;
+}
+.butnews{
+    width: 192.188px;
+    height: 38px;
+    padding: 7px 20px;
+    text-align: center;
+    background-color:black ;
+    color: white;
+    border-radius: 20px;
+}
+.newsp{
+    color: black;
+    padding: 10px 0px;
+    padding-bottom: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.pboost{
+    display: flex;
+    justify-content: space-between;
+    height: 412px;
+}
+.boostimg{
+    width: 500px;
+    padding: 10px;
+}
+.boost{
+    width: 560px;
+    padding: 10px;
+}
+.boosth2{
+    font-size: 44px;
+    font-weight: 700;
+}
+.boostp{
+    margin: 0px 0px 14.4px;
+    color: black;
+    font-weight: 400;
+    font-size: 17px;
+    padding-bottom: 20px;
+}
+.butboost{
+    width: 131.98px;
+    height: 38px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 6px 18px;
+    border-radius: 20px;
+}
+.pcoming{
+    display: flex;
+    justify-content: space-between;
+    padding: 64px 0px 0px;
+    align-items: center;
+    padding-bottom: 10px;
+}
+.comingh2{
+    font-size: 44px;
+    font-weight: 700;
+}
+.butcoming{
+    border: 3px solid rgb(0, 135, 219);
+    width: 234.375px;
+    height: 46px;
+    text-align: center;
+    padding: 10px 24px;
+    border-radius: 30px;
+    background-color: rgb(0, 135, 219);
+    color: #FFFFFF;
+}
+.butcoming:hover{
+    background-color: #FFFFFF;
+    color: rgb(0, 135, 219);
+}
+.coming{
+    border-radius: 10px;
+    background-color:#C0E7FF;
+    width: 182px;
+    height: 21px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+}
+.BoostHer{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+#BoostHer{
+    padding: 0px 0px 42px;
+}
+.boostherh5{
+    font-weight: 700;
+    padding: 15px 0px;
+    font-size: 20px;
+}
+#just{
+    text-decoration: underline;
+}
+.subscribe{
+    background-image:url(image/background.jpg);
+    background-size: cover;
+    position: relative;
+    height:441.781px;
+    padding: 0px 10px;
+}
+#subscribeparent{
+    padding: 10px 0px;
+    text-align: center;
+    color: #FFFFFF;
+    width: 550px;
+    position: relative;
+}
+.subscribep{
+    padding: 64px 0px;
+    text-align: center;
+    position: absolute;
+    width: 550px;
+}
+.subc{
+    display: flex;
+    justify-content: center;
+}
+.subsnews{
+    width: 240px;
+    height: 21px;
+    border-radius: 20px;
+    background-color:#C0E7FF;
+    font-size: 15px;
+}
+.subsh2{
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    padding: 30px 0px;
+}
+.subsinput{
+    width:570px ;
+    height:50px ;
+    padding: 6px 10px;
+    border-radius: 30px;
+    color:#FFFFFF;
+    background-color:transparent;
+    border: 2px solid #FFFFFF;
+}
+.subsinput::placeholder{
+    color: #FFFFFF;
+}
+.inputbut{
+    padding: 10px 20px ;
+    width: 89.625px;
+    height: 48px;
+    text-align: center;
+    font-size: 15px;
+    border-radius: 30px;
+    position: absolute;
+    right:-18px ;
+    bottom: 65px;
+    color: #FFFFFF;
+    background-color:#579af6;
+    border: none;
+}
+.inputbut:hover{
+    background-color: #FFFFFF;
+    color: black;
+}
+footer{
+    background-color: #000000;
+    color: white;
+    margin-bottom: -15px;
+}
+.footp{
+    display:flex ;
+    padding: 64px 0px 24px;
+    justify-content: space-between;
+}
+.footp li{
+    list-style: none;
+    font-size: 15px;
+    font-weight: 700;
+    width: 180px;
+    padding-bottom: 5px;
+}
+.footp a{
+    color: white;
+}
+.footsla{
+    padding-bottom: 50px;
+}
+.footp1{
+    width: 297px;
+}
+.footp1a{
+    width: 205px;
+}
+.footp h2{
+    font-size: 18px;
+    font-weight: 700;
+}
+.footimage {
+    display: flex;
+    padding: 15px 0px;
+}
+.footimage img{
+    padding-left: 10px;
+}
+.foot24{
+    text-align: center;
+    font-size: 14px;
+    font-weight: 300;
+    margin: 0px 0px 14.4px;
+    padding: 35px 0px;
+}
+.product{
+    background-image: url(image/crop\ product.jpg);
+    position: relative;
+    background-size: cover;
+    height: 420px;
+}
+.pword{
+    font-size: 44px;
+    font-weight: 700;
+    top: 64%;
+    left: 9%;
+    position: absolute;
+    color: white;
+}
+.selfplaced{
+   width: 182px; 
+   height: 21px;
+   background-color:#C0E7FF;
+   border-radius: 20px;
+   text-align: center;
+}
+.boss{
+    display: flex;
+    justify-content: space-between;
+    padding: 64px 0px 0px 42px;
+    align-items: flex-start;
+}
+.boss1{
+    padding: 10px;
+    width: 60%;
+}
+.boss1 h2{
+    font-size:44px ;
+    font-weight:700 ;
+}
+.boss2{
+    padding: 10px;
+    width: 40%;
+    display: flex;
+    height: 100%;
+    align-self: flex-end;
+    justify-content: flex-end;
+    
+}
+.bossbut{
+    width: 154.984px;
+    height: 46px;
+    border: 3px solid #0087DB;
+    text-align: center;
+    padding: 8px 10px;
+    border-radius: 30px;
+    background-color :#0087DB;
+}
+.bossbut:hover{
+    background-color: #FFFFFF;
+    color: #0087DB;
+}
+.bossbut a{
+    color: #FFFFFF;
+}
+.bossbut a:hover{
+    color: #0087DB;
+}
+.aboutcourse{
+    padding: 0px 0px 54px;
+    display: flex;
+    gap: 20px;
+    /* justify-content: space-evenly; */
+}
+.aboutcoursechild{
+    padding: 10px;
+}
+.aboutcoursechild h2{
+    font-size: 22px;
+    font-weight: 700;
+    color: #0087DB;
+    width: 100%;
+}
+.aboutcoursechild2{
+    width: 100%;
+}
+
+@media (max-width:576px){
+    
+    .cartext1{
+        font-size: 10px;
+        padding: 2px 5px;
+        
+    }
+    .cartext1 
+    
+}
+@media (min-width:768px) and (max-width:1023px){
+    
+}
